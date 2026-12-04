@@ -6,7 +6,7 @@
 
 Responsive, static portfolio for an Applied AI student in Halmstad, Sweden. It links to five deployed educational demos and one existing software utility. Built with HTML and CSS, without a frontend framework, analytics trackers or external scripts.
 
-The demos are AI-assisted learning projects; datasets are fictional or synthetic where indicated. This site does not claim professional client work or production validation.
+The demos are AI-assisted learning projects using fictional or synthetic examples. Four separate public-data experiments are linked with measured results and limitations. All project graphics are decorative illustrations, not screenshots. This site does not claim professional client work or production validation.
 
 ## Preview locally
 
