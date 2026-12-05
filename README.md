@@ -23,3 +23,15 @@ Make the repository public after reviewing its contents. In Settings → Pages, 
 ## Accessibility
 
 Semantic landmarks, keyboard focus indicators, skip navigation, responsive layout, and reduced-motion support. Visual project graphics are decorative illustrations, not screenshots.
+
+## Search visibility and deployment checks
+
+The homepage includes a canonical URL, descriptive title and meta description, Open Graph metadata, and Schema.org ProfilePage/Person JSON-LD linking the public GitHub and LinkedIn profiles. The [XML sitemap](https://itshamodi2005.github.io/portfolio-website/sitemap.xml) lists the canonical homepage.
+
+After changing the site:
+
+1. Check the latest GitHub Pages deployment under Actions.
+2. Open the public homepage and sitemap to confirm the published files are accessible.
+3. For significant content changes, use URL Inspection in Google Search Console to check the canonical homepage and request recrawling if needed. Keep the existing ownership verification file intact.
+
+Sitemap submission and crawl requests help discovery but do not guarantee indexing speed or search rankings.
