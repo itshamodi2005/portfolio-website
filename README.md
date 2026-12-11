@@ -35,3 +35,7 @@ After changing the site:
 3. For significant content changes, use URL Inspection in Google Search Console to check the canonical homepage and request recrawling if needed. Keep the existing ownership verification file intact.
 
 Sitemap submission and crawl requests help discovery but do not guarantee indexing speed or search rankings.
+
+## Contact links
+
+The Email me button opens Gmail's compose page in a new tab with the recipient prefilled, rather than relying on a locally configured mail application. Sending requires a signed-in Gmail account. GitHub and LinkedIn links provide alternative contact routes.
